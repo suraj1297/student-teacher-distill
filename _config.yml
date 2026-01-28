@@ -1,0 +1,4 @@
+title: Listwise Knowledge Distillation for Dense Retrieval
+description: Achieving cross-encoder quality from a single bi-encoder through listwise knowledge distillation
+author: Suraj Desai
+theme: jekyll-theme-cayman
